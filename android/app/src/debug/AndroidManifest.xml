@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    
+    <!-- Mock location permission - only for debug builds -->
+    <!-- This allows testing with mock locations in development -->
+    <uses-permission android:name="android.permission.ACCESS_MOCK_LOCATION" tools:node="merge" />
+</manifest>

@@ -1,0 +1,40 @@
+{
+    "project_info": {
+      "project_number": "812082105559",
+      "firebase_url": "https://barangay-booking-system-default-rtdb.asia-southeast1.firebasedatabase.app",
+      "project_id": "barangay-booking-system",
+      "storage_bucket": "barangay-booking-system.firebasestorage.app"
+    },
+    "client": [
+      {
+        "client_info": {
+          "mobilesdk_app_id": "1:812082105559:android:ea86476f623a093ca57492",
+           "android_client_info": {
+             "package_name": "com.brgyreservmobile"
+           }
+        },
+        "oauth_client": [
+          {
+            "client_id": "812082105559-tnk0v4cj33k6hkhiit7r6ghdr754vn8c.apps.googleusercontent.com",
+            "client_type": 3
+          }
+        ],
+        "api_key": [
+          {
+            "current_key": "AIzaSyCwOwrOG-iJ8SZuRjh1Hv5A0JYyHoMcz4o"
+          }
+        ],
+        "services": {
+          "appinvite_service": {
+            "other_platform_oauth_client": [
+              {
+                "client_id": "812082105559-tnk0v4cj33k6hkhiit7r6ghdr754vn8c.apps.googleusercontent.com",
+                "client_type": 3
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "configuration_version": "1"
+  }

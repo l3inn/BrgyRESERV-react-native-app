@@ -1,0 +1,28 @@
+{
+  "name": "brgyresrv-payment-webhook",
+  "version": "1.0.0",
+  "description": "Payment webhook handler for BrgyRESRV mobile app",
+  "main": "payment-webhook-handler.js",
+  "scripts": {
+    "start": "node payment-webhook-handler.js",
+    "dev": "nodemon payment-webhook-handler.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "payment",
+    "webhook",
+    "xendit",
+    "react-native",
+    "deep-linking"
+  ],
+  "author": "BrgyRESRV Team",
+  "license": "MIT"
+}
+
